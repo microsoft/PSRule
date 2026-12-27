@@ -13,6 +13,8 @@
     <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
     <TreatWarningsAsErrors>True</TreatWarningsAsErrors>
     <PackAsTool>true</PackAsTool>
+    <!-- The outer tool package has no symbols; RID-specific packages retain theirs. -->
+    <IncludeSymbols Condition="'$(RuntimeIdentifier)' == ''">false</IncludeSymbols>
     <ToolCommandName>ps-rule</ToolCommandName>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RuntimeIdentifiers>win-x64;linux-x64;linux-musl-x64;osx-x64</RuntimeIdentifiers>
