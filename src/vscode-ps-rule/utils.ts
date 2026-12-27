@@ -11,7 +11,7 @@ import { configuration } from './configuration';
 import { ext } from './extension';
 import { logger } from './logger';
 
-const dotnetVersion = '8.0';
+const dotnetVersion = '10.0';
 const packagedPath = 'server/Microsoft.PSRule.EditorServices.dll';
 
 export interface PSRuleLanguageServer {

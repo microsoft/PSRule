@@ -103,7 +103,7 @@ This will automatically install compatible versions of all dependencies.
 
 ## With CLI
 
-PSRule can be installed from NuGet.org using the .NET CLI where the .NET 8.0 SDK is available.
+PSRule can be installed from NuGet.org using the .NET CLI where the .NET 10.0 SDK is available.
 You can use this option to install on CI workers that are not natively supported.
 
 To install PSRule as a global tool use the following command line:
@@ -129,24 +129,16 @@ You can use this option to install on CI workers that are not natively supported
 
 ### Prerequisites
 
-Operating System      | Tool                                                         | Installation Link
-----------------      | ----                                                         | -----------------
-Windows               | Windows PowerShell 5.1 with .NET Framework 4.7.2 or greater. | [link][3]
-Windows, MacOS, Linux | PowerShell version 7.4.x or greater.                         | [link][4]
+Operating System      | Tool                                   | Installation Link
+----------------      | ----                                   | -----------------
+Windows, MacOS, Linux | PowerShell version 7.6.x or greater.  | [link][3]
 
-!!! Note
-    If you are using Windows PowerShell you may need to bootstrap NuGet before you can install modules.
-    The NuGet package provider is not installed in Windows PowerShell be default.
-    For instructions see [Bootstrapping NuGet][6].
-
-  [3]: https://dotnet.microsoft.com/download/dotnet-framework/net48
-  [4]: https://github.com/PowerShell/PowerShell#get-powershell
-  [6]: https://learn.microsoft.com/powershell/scripting/gallery/how-to/getting-support/bootstrapping-nuget
+  [3]: https://github.com/PowerShell/PowerShell#get-powershell
 
 ### Installing PowerShell
 
 PowerShell 7.x can be installed on MacOS, Linux, and Windows but is not installed by default.
-For a list of platforms that PowerShell 7.4 is supported on and install instructions see [Get PowerShell][4].
+For a list of platforms that PowerShell 7.6 is supported on and install instructions see [Get PowerShell][3].
 
 ### Getting the modules
 
@@ -241,9 +233,9 @@ The following PowerShell modules will be automatically install if the required v
 
 These additional modules are only required for building PSRule.
 
-Additionally .NET SDK v8 is required.
+Additionally .NET SDK v10 is required.
 .NET will not be automatically downloaded and installed.
-To download and install the latest SDK see [Download .NET 8.0][dotnet].
+To download and install the latest SDK see [Download .NET 10.0][dotnet].
 
 ## Limited access networks
 
@@ -277,10 +269,5 @@ After downloading the modules, copy the module directories to devices with restr
 !!! Tip
     If you use additional rules modules such as PSRule for Azure you should also save these for offline use.
 
-!!! Note
-    If you are using Windows PowerShell you may need to bootstrap NuGet before you can install modules.
-    The NuGet package provider is not installed in Windows PowerShell be default.
-    For instructions see [Bootstrapping NuGet][6].
-
 [module]: https://www.powershellgallery.com/packages/PSRule
-[dotnet]: https://dotnet.microsoft.com/download/dotnet/8.0
+[dotnet]: https://dotnet.microsoft.com/download/dotnet/10.0

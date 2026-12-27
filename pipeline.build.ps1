@@ -111,7 +111,7 @@ task BuildDotNet {
     }
     exec {
         # Build library
-        dotnet build src/PSRule.Tool -c $Configuration -f net8.0 -p:version=$Build
+        dotnet build src/PSRule.Tool -c $Configuration -f net10.0 -p:version=$Build
         dotnet build src/PSRule.SDK -c $Configuration -f netstandard2.0 -p:version=$Build
         dotnet publish src/PSRule -c $Configuration -f netstandard2.0 -o $(Join-Path -Path $PWD -ChildPath out/modules/PSRule) -p:version=$Build
     }
@@ -331,13 +331,13 @@ task TestModule Dependencies, {
 # Synopsis: Run self-test validation.
 task Rules {
     exec {
-        dotnet run --project src/PSRule.Tool -f net8.0 -- run --path ./.ps-rule --output NUnit3 --output-path reports/ps-rule-dotnet.xml --option ./ps-rule-ci.yaml;
+        dotnet run --project src/PSRule.Tool -f net10.0 -- run --path ./.ps-rule --output NUnit3 --output-path reports/ps-rule-dotnet.xml --option ./ps-rule-ci.yaml;
     }
 }
 
 task Benchmark {
     if ($Benchmark -or $BuildTask -eq 'Benchmark') {
-        dotnet run --project src/PSRule.Benchmark -f net8.0 -c Release -- benchmark --output $PWD;
+        dotnet run --project src/PSRule.Benchmark -f net10.0 -c Release -- benchmark --output $PWD;
     }
 }
 
