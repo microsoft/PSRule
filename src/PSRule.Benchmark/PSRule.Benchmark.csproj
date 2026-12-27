@@ -15,7 +15,7 @@
 
   <ItemGroup>
     <PackageReference Include="BenchmarkDotNet" Version="0.15.8" />
-    <PackageReference Include="Microsoft.PowerShell.SDK" Version="7.6.10" />
+    <PackageReference Include="Microsoft.PowerShell.SDK" Version="7.6.11" />
     <PackageReference Include="System.Net.Http.WinHttpHandler" Version="10.0.16" />
     <PackageReference Include="Microsoft.Extensions.CommandLineUtils" Version="1.1.1" />
     <PackageReference Include="System.Text.RegularExpressions" Version="4.3.1" />
