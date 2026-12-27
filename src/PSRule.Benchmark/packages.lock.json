@@ -109,6 +109,15 @@
           "System.IO.Hashing": "11.0.1"
         }
       },
+      "System.Drawing.Common": {
+        "type": "Direct",
+        "requested": "[11.0.1, )",
+        "resolved": "11.0.1",
+        "contentHash": "5EywkmxpBqYu/VzKKGbnmttwJO7kiJqUmKIwak3J//Hy7RUx1T1HRTDtM93nx9efExIZ8p7+Opajl2KJi2vnTw==",
+        "dependencies": {
+          "Microsoft.Win32.SystemEvents": "11.0.1"
+        }
+      },
       "System.Net.Http.WinHttpHandler": {
         "type": "Direct",
         "requested": "[10.0.16, )",
@@ -652,8 +661,8 @@
       },
       "Microsoft.Win32.SystemEvents": {
         "type": "Transitive",
-        "resolved": "10.0.16",
-        "contentHash": "42Q0BGcml/MkSJDXWQAU2uUmnk+60HqjhTEq/arL5luwNP1m8pHowCR4Nzr+LIFYtnvD10yUIJOfmiM27LVXMA=="
+        "resolved": "11.0.1",
+        "contentHash": "V0QFnRdBLVD0idD1Fq88jypOfAjkZEeoAlrAiszlexiUddE2yylYZqQaLjZt1J1/AaggKuTY1We6IaLxiK654Q=="
       },
       "Microsoft.Windows.Compatibility": {
         "type": "Transitive",
@@ -958,14 +967,6 @@
         "type": "Transitive",
         "resolved": "10.0.16",
         "contentHash": "W/0fvj3BmSsMCFvh/0nCxqDqNP95Kj1QBlRdBg1nncUziFM5RLCFqoMKMc7ETKhPTdyq82LleXWSI1nwusDztA=="
-      },
-      "System.Drawing.Common": {
-        "type": "Transitive",
-        "resolved": "10.0.16",
-        "contentHash": "89q+y+ngrh2WIkNgrss401jZIfbNc2vMcgTwJPJY5DyDqKHDIZgn3wXo0zNyt8emEU5PiWb4GKm1z/arHPyfVw==",
-        "dependencies": {
-          "Microsoft.Win32.SystemEvents": "10.0.16"
-        }
       },
       "System.IO.Hashing": {
         "type": "Transitive",
