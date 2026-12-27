@@ -268,12 +268,10 @@ Supporting scripts that directly use the old names may not work correctly until 
 
 ## Changes to supported platforms
 
-### Using PowerShell 7.4 or later
+### Using PowerShell 7.6 or later
 
 From _v3.0.0_, PSRule requires:
 
-- Windows PowerShell 5.1 for running as a PowerShell module. _OR_
-- PowerShell 7.4 or later for development, building locally, or running as a PowerShell module.
+- PowerShell 7.6 or later for development, building locally, or running as a PowerShell module.
 
-Support for Windows PowerShell 5.1 is deprecated and will be removed in a future release of PSRule (v4).
-We recommend upgrading to PowerShell 7.4 or later.
+Support for Windows PowerShell 5.1 has been removed.

@@ -17,6 +17,8 @@ updates:
     groups:
       # Group PowerShell packages that have inter-dependencies
       dev-powershell:
+        update-types:
+          - patch
         patterns:
           - System.Management.Automation
           - Microsoft.PowerShell.SDK
@@ -28,6 +30,9 @@ updates:
           - xunit
           - xunit.runner.visualstudio
           - Microsoft.SourceLink.GitHub
+      omni-sharp:
+        patterns:
+          - OmniSharp.Extensions.*
 
     ignore:
       - dependency-name: gitversion.tool
