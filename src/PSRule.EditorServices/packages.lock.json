@@ -1047,8 +1047,8 @@
       },
       "System.Net.Http.WinHttpHandler": {
         "type": "Transitive",
-        "resolved": "10.0.16",
-        "contentHash": "bqZhhNJw+GROFqXDplLGnpE0HXuWSMI88jHNz1b66t+sgfpCnVkmIwZgVr/ErrtBTS+OvFCH7NXnBqTxnlqQAw=="
+        "resolved": "11.0.1",
+        "contentHash": "gCJ9hPAjn6V0XJhHaBmik+t95qwcSH6RYi4BiZR/mEbleiuuS8KKVYUo+8w6LHxJtnaa+N7gDJrsGUXVCrSXJQ=="
       },
       "System.Reactive": {
         "type": "Transitive",
@@ -1175,7 +1175,7 @@
           "NuGet.Protocol": "[8.0.1, )",
           "System.CommandLine": "[2.0.5, )",
           "System.Drawing.Common": "[11.0.1, )",
-          "System.Net.Http.WinHttpHandler": "[10.0.16, )"
+          "System.Net.Http.WinHttpHandler": "[11.0.1, )"
         }
       },
       "Microsoft.PSRule.Core": {

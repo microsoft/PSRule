@@ -18,7 +18,7 @@
     <PackageReference Include="NuGet.Protocol" Version="8.0.1" />
     <PackageReference Include="Microsoft.PowerShell.SDK" Version="7.6.11" />
     <PackageReference Include="System.Drawing.Common" Version="11.0.1" />
-    <PackageReference Include="System.Net.Http.WinHttpHandler" Version="10.0.16" />
+    <PackageReference Include="System.Net.Http.WinHttpHandler" Version="11.0.1" />
     <PackageReference Include="System.CommandLine" Version="2.0.5" />
     <PackageReference Include="Microsoft.CodeAnalysis.NetAnalyzers" Version="11.0.101">
       <PrivateAssets>all</PrivateAssets>
