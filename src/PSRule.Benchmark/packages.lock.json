@@ -124,12 +124,6 @@
         "resolved": "11.0.1",
         "contentHash": "gCJ9hPAjn6V0XJhHaBmik+t95qwcSH6RYi4BiZR/mEbleiuuS8KKVYUo+8w6LHxJtnaa+N7gDJrsGUXVCrSXJQ=="
       },
-      "System.Text.RegularExpressions": {
-        "type": "Direct",
-        "requested": "[4.3.1, )",
-        "resolved": "4.3.1",
-        "contentHash": "N0kNRrWe4+nXOWlpLT4LAY5brb8caNFlUuIRpraCVMDLYutKkol1aV079rQjLuSxKMJT2SpBQsYX9xbcTMmzwg=="
-      },
       "BenchmarkDotNet.Annotations": {
         "type": "Transitive",
         "resolved": "0.15.8",
