@@ -93,6 +93,8 @@ updates:
           - mdx-truly-sane-lists
           - mike
           - semver
+    cooldown:
+      default-days: 7
 
   # Maintain dependencies for npm.
   - package-ecosystem: npm
@@ -118,6 +120,8 @@ updates:
       - dependency-name: '@types/node'
         update-types:
           - version-update:semver-major
+    cooldown:
+      default-days: 7
 
   # Maintain dependencies for Dev Containers
   - package-ecosystem: devcontainers
@@ -138,3 +142,5 @@ updates:
         update-types:
           - version-update:semver-major
           - version-update:semver-minor
+    cooldown:
+      default-days: 7
