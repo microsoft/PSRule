@@ -61,3 +61,8 @@ This skill is Markdown-only; do not add helper scripts or automation to perform 
    Report command failures explicitly, distinguishing dependency or environment failures from version mismatches.
 5. Summarize the types version, engine range, lockfile changes, and packaging result.
    Do not claim packaging passed if it could not be run.
+6. When the update changes the VS Code engine minimum, update or add an `Engineering` entry in the
+   `Unreleased` section of [docs/changelog.md](../../../docs/changelog.md). Keep the engine version
+   current and link the associated PSRule pull request, not the upstream DefinitelyTyped source.
+   Verify that the pull request link resolves to the intended update; replace any stale version or
+   pull request reference in the existing unreleased engine entry.
