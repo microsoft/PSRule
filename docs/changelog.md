@@ -25,8 +25,19 @@ See [upgrade notes][1] for helpful information when upgrading from previous vers
 ## Unreleased
 
 - Engineering:
-  - Bump vscode engine to v1.134.0.
-    [#3436](https://github.com/microsoft/PSRule/pull/3436)
+  - **Important change**: Dropped legacy support for Windows PowerShell.
+    [#3580](https://github.com/microsoft/PSRule/pull/3580)
+    - Support moved to support PowerShell 7.6 LTS and later.
+  - Bump Microsoft.PowerShell.SDK to 7.6.11.
+    [#3582](https://github.com/microsoft/PSRule/pull/3582)
+  - Bump vscode engine to v1.150.0.
+    [#3575](https://github.com/microsoft/PSRule/pull/3575)
+  - Bump vscode-languageclient to v12.0.0.
+    [#3575](https://github.com/microsoft/PSRule/pull/3575)
+  - Bump fs-extra to v11.4.1.
+    [#3531](https://github.com/microsoft/PSRule/pull/3531)
+  - Bump YamlDotNet to v18.1.2.
+    [#3575](https://github.com/microsoft/PSRule/pull/3575)
 
 ## v3.0.0-B0783 (pre-release)
 

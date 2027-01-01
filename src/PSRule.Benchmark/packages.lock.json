@@ -978,6 +978,11 @@
         "resolved": "10.0.16",
         "contentHash": "OX8OTPgl/Pwilq55fhhhq7bq2wdsSdJdSMLP4JOoBtGMHuDKVxo8Aey/UrcOlkfcC7yEjM5TIB/iS0UjfoMJLA=="
       },
+      "System.IO.Pipelines": {
+        "type": "Transitive",
+        "resolved": "11.0.1",
+        "contentHash": "feMBVdqRSSusRELiA8eS5GTUUbo3nacQMsqlLteqQ1BLkHoW960jgcW8fSwYr483UWn2QL6cZfpp7FFqmvu1tw=="
+      },
       "System.IO.Ports": {
         "type": "Transitive",
         "resolved": "10.0.16",
@@ -1113,6 +1118,20 @@
         "resolved": "10.0.16",
         "contentHash": "QbTte2DjebKrpVEOA68Z5KkiQcfXCYi7trC5SAzsVduRQt8f92TblzsyOYP7/0vx23vg7+RoXG5dhmEaS9xu5w=="
       },
+      "System.Text.Encodings.Web": {
+        "type": "Transitive",
+        "resolved": "11.0.1",
+        "contentHash": "v392Ljqdp5GlxJocaEJ+h0md6vf/7aBhSAYki0rMXw4KzZDkhFT6QdVy8njfdrl8T5Xy48GDa0QB0UTgYYzG8g=="
+      },
+      "System.Text.Json": {
+        "type": "Transitive",
+        "resolved": "11.0.1",
+        "contentHash": "kG6MwRvVAzYZyiGYddvC9vqL5FXJva0nGCW69oAsCmWh3zxipvz2QC78o+Z42wH8lSCI4E7vP4Hk9TvhcLmCwA==",
+        "dependencies": {
+          "System.IO.Pipelines": "11.0.1",
+          "System.Text.Encodings.Web": "11.0.1"
+        }
+      },
       "System.Web.Services.Description": {
         "type": "Transitive",
         "resolved": "8.1.2",
@@ -1142,7 +1161,8 @@
           "Microsoft.Extensions.Hosting": "[8.0.1, )",
           "Microsoft.PSRule.Badges": "[0.0.1, )",
           "Microsoft.PSRule.Types": "[0.0.1, )",
-          "Sarif.Sdk": "[2.4.16, )"
+          "Sarif.Sdk": "[2.4.16, )",
+          "System.Text.Json": "[11.0.1, )"
         }
       },
       "Microsoft.PSRule.Types": {
