@@ -176,7 +176,7 @@ jobs:
       - name: Install dependencies
         timeout-minutes: 3
         run: |
-          npm install --global @vscode/vsce --force
+          npm install --global @microsoft/artifacts-npm-credprovider --registry https://pkgs.dev.azure.com/artifacts-public/23934c1b-a3b5-4b70-9dd3-d1bef4cc72a0/_packaging/AzureArtifacts/npm/registry/
           npm install
 
           dotnet restore

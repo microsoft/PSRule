@@ -563,7 +563,8 @@
     "package:dotnet": "dotnet build ./src/PSRule.EditorServices/ --output server/",
     "package:pack": "vsce package --dependencies --pre-release --no-git-tag-version --no-update-package-json --githubBranch main --out out/package/ --readme-path src/vscode-ps-rule/README.md --changelog-path docs/changelog.md --baseImagesUrl https://raw.githubusercontent.com/microsoft/PSRule/refs/heads/main/",
     "package:esbuild": "node esbuild.mjs",
-    "test": "npm run build:dotnet && npm run build:esbuild && vscode-test"
+    "test": "npm run build:dotnet && npm run build:esbuild && vscode-test",
+    "connect": "artifacts-npm-credprovider && npm install"
   },
   "dependencies": {
     "fs-extra": "11.4.1",
@@ -595,7 +596,8 @@
   "allowScripts": {
     "keytar@7.9.0": true,
     "esbuild@0.28.2": true,
-    "@vscode/vsce-sign@2.1.1": true
+    "@vscode/vsce-sign@2.1.1": true,
+    "@microsoft/artifacts-credprovider-wrapper": true
   },
   "overrides": {
     "minimatch@>11.0.23": "11.0.23"
